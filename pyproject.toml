@@ -1,0 +1,5 @@
+[project]
+name = "tiny_src"
+version = "0.1.5"
+description = "tiny-src bits"
+requires-python = ">=3.11"
